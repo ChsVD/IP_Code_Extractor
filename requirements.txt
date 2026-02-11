@@ -1,0 +1,20 @@
+# --- 核心解析引擎 (必须) ---
+libclang==18.1.1
+tree-sitter==0.25.0
+tree-sitter-c==0.24.1
+
+# --- Web 框架/API (请确认您使用的是 FastAPI 还是 Flask) ---
+# 如果您的工具是基于 FastAPI 的：
+fastapi==0.123.9
+uvicorn==0.38.0
+pydantic==2.12.5
+
+# 如果您的工具是基于 Flask 的（列表中同时也存在 Flask，这很罕见）：
+# Flask==3.1.2
+# flask-restx==1.3.2
+
+# --- 其他可能用到的工具 (请确认代码中是否import了它们) ---
+# 用于旧版流程生成 Bitcode 的工具，如果现在纯用 libclang 解析源码，这个可能不需要了
+wllvm==1.3.1
+# 用于生成 UML 图的工具，如果现在不需要生成图片，可以剔除
+plantuml==0.3.0

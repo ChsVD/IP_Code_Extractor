@@ -1,0 +1,46 @@
+# --- Python 通用忽略 ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- 虚拟环境 (根据你的Dockerfile习惯) ---
+venv/
+.venv/
+/opt/venv/
+
+# --- IDE 配置 (截图中有 .idea) ---
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- 项目特定 (根据截图) ---
+# 忽略输出文件夹
+output/
+# 如果 test_project 是很大的测试集且不需要版本控制，可以忽略，否则保留
+# test_project/
+# 忽略临时的记录文件
+record/
+
+# --- 系统文件 ---
+.DS_Store
+Thumbs.db
