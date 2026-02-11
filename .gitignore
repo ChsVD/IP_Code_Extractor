@@ -41,6 +41,9 @@ output/
 # 忽略临时的记录文件
 record/
 
+test_project/new_ip_file
+test_project/SAMCode_V1.00
+
 # --- 系统文件 ---
 .DS_Store
 Thumbs.db
